@@ -7,3 +7,5 @@
 [[Views]]
 
 [[Settings]]
+
+[[Monitoring Settings]]
