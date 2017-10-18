@@ -9,3 +9,5 @@
 [[Settings]]
 
 [[Monitoring Settings]]
+
+[[Troubleshooting]]
