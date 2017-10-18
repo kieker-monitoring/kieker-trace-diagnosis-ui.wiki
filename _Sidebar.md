@@ -13,4 +13,4 @@
 [[Troubleshooting]]
 
 
-[[Bugs und Featurewishes]]
+[[Bugs und Feature Wishes]]
