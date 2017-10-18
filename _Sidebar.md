@@ -11,3 +11,6 @@
 [[Monitoring Settings]]
 
 [[Troubleshooting]]
+
+
+[[Bugs und Featurewishes]]
