@@ -1,1 +1,1 @@
-If any issues occur, which are not covered by this wiki, or you find bugs or have feature wishes, don't hesitate to open an issue here on Github.
+If any issues occur, which are not covered by this wiki, or you find bugs or have feature wishes, don't hesitate to open an issue in our Jira at https://kieker-monitoring.atlassian.net.
