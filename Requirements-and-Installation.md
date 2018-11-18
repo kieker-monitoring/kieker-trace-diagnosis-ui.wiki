@@ -3,10 +3,11 @@ The following requirements are necessary to use <i>Kieker Trace Diagnosis</i>.
 			<li>Windows or Linux</li>
 			<li>Java Runtime Environment 8 Update 60 or higher for Version 1.x and 2.x.
                         <li>Java Runtime Environment 9 or higher for Version 3.x.</li>
+                        <li>Java Runtime Environment 11 or higher for Version 4.x.</li>
 		</ul>
 		
-The usage of Oracle's JDK for the tool is recommended.
-The troubleshooting for the usage of OpenJDK can be found in the troubleshooting section.
+Until Version 3.x the usage of Oracle's JDK for the tool is recommended.
+The troubleshooting for the usage of OpenJDK can be found in the troubleshooting section. Since Version 4.x the usage of the OpenJDK is recommended.
 The memory usage of the tool depends on the size of the monitoring logs.
 As guideline it is recommended to provide twice the size of the monitoring logs.</br></br>
 
