@@ -13,5 +13,5 @@ The memory usage of the tool depends on the size of the monitoring logs.
 As guideline it is recommended to provide twice the size of the monitoring logs.</br></br>
 
 For the installation, it is only necessary to unpack the archive <i>Kieker Trace Diagnosis-[version]-linux.tgz</i>, respectively <i>Kieker Trace Diagnosis-[version]-windows.zip</i>, into an abritary folder.
-The application can subsequently be started with the star script <i>start.sh</i>, respectively <i>start.bat</i>, in the folder <i>bin</i>.
+The application can subsequently be started with the script <i>start.sh</i>, respectively <i>start.bat</i>, in the folder <i>bin</i>.
 The application should have write permissions for the folder from which it has been started.
