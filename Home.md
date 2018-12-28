@@ -1,3 +1,3 @@
-Kieker Trace Diagnosis is a tool that has been developed to present Kieker monitoring logs in a tabular way and make them searchable. A focus has been put on memory usage and performance, which means that bigger logs in the range of several million method calls can still be opened.
+We developed the Kieker Trace Diagnosis tool to display Kieker monitoring logs in a tabular way and to help you find performance issues in those logs. You can filter and sort the data in various ways. We put a main focus on memory usage and performance, which means that bigger logs in the range of several million method calls can still be processed. We also made sure that even slightly damaged and incomplete monitoring logs are handled in a correct way.
 
 [[https://github.com/kieker-monitoring/kieker-trace-diagnosis-ui/blob/master/kieker-trace-diagnosis-website/img/TracesView.jpg]]
