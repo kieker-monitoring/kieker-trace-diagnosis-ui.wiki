@@ -3,7 +3,7 @@ The following requirements are necessary to use <i>Kieker Trace Diagnosis</i>.
 			<li>Windows or Linux</li>
 			<li>Java Runtime Environment 8 (with JavaFX) Update 60 or higher for Version 1.x and 2.x.
                         <li>Java Runtime Environment 9 (with JavaFX) or higher for Version 3.x.</li>
-                        <li>Java Runtime Environment 11 or higher for Version 4.x.</li>
+                        <li>Java Runtime Environment 11 or higher for Version 4.x. and 5.x</li>
 		</ul>
 		
 Until Version 3.x the usage of Oracle's JDK for the tool is recommended.
